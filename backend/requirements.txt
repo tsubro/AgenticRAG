@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+chromadb
+apscheduler
+slack-sdk
+atlassian-python-api
+pytest
+httpx
+python-dotenv
+langchain
+langchain-groq
+langchain-community
+pydantic
+pydantic-settings
+uuid6
